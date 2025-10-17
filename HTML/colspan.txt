@@ -1,0 +1,26 @@
+<html>
+<head>
+<title>table..</title>
+</head>
+<body>
+<table border="1" cellpadding="10" cellspacing="0" bordercolor="pink" >
+<tr>
+<th colspan="2">phone number1</th>
+<th colspan="2">email id</th>
+</tr>
+<tr>
+<th>phone number1</th>
+<th>phone number2</th>
+<th>email id 1</th>
+<th>email id 2</th>
+</tr>
+<tr>
+<td>9571256523</td>
+<td>7943467186</td>
+<td>hema@gmail.com</td>
+<td> harshini@gmail.com</td>
+</tr>
+</table>
+</body>
+</html>
+

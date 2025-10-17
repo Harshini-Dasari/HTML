@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+<title>Thumb Nail image</title>
+<style>
+body{
+    font-family: Arial, sans-serif;
+
+}
+
+.gallery{
+   display: flex;
+   flex-wrap: wrap;
+  
+   gap: 15px;
+   margin-top: 20px;
+}
+
+.gallery a img{
+   width: 100px;
+   height: 100px;
+   object-fit: cover;
+   border: 2px; solid #ccc;
+   border-radius: 8px
+   transition: transform 0.3s;
+}
+
+.gallery a img: hover{
+      transform: scale(1.1)
+      border-color: #666;
+}
+</style>
+</head>
+<body>
+<h3>24B11CS095</h3>
+   <h1>My Images</h1>
+<h3>click here to get full sized image</h3>
+   <div class="gallery">
+  <a href="C:\Users\dasar\OneDrive\Desktop\HTML\hema2.jpg" target="_blank">
+  <img src="C:\Users\dasar\OneDrive\Desktop\HTML\hema2.jpg">
+</a>
+<a href="C:\Users\dasar\OneDrive\Desktop\HTML\hema.jpg" target="_blank">
+  <img src="C:\Users\dasar\OneDrive\Desktop\HTML\hema.jpg">
+</a>
+<a href="C:\Users\dasar\OneDrive\Desktop\HTML\hema1.jpg" target="_blank">
+  <img src="C:\Users\dasar\OneDrive\Desktop\HTML\hema1.jpg">
+</a>
+</div>
+</body>
+</html>

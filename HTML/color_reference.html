@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Color Reference Methods</title>
+    <style>
+       body{
+         font-family: Arial, sans-serif;
+         padding:20px;
+         background-color:#f9f9f9;
+         }
+          h1{
+            text-align:center;
+          }
+         .color-box{
+         width:250px;
+         height:100px;
+         color:white;
+         display:flex;
+        align-items:center;
+        justify-content:center;
+        margin:15px;
+        font-size:18px;
+        font-weight:bold;
+        border-radius:8px;
+        box-shadow:0 4px 6px rgba(0,0,0,0.1);
+        }
+
+       /*1.Named color*/
+      .named-color{
+         background-color:tomato;/*CSS Named Color*/
+       }
+       /*2.Hexa Decimal Notation*/
+      .hexa-color{
+         background-color:#1E90FF;/*Dodger Blue*/
+       }
+       /*3.RGB Notation*/
+      .rgb-color{
+         background-color:rgb(34,139,34);/*Forest Color*/
+       }
+       /*4.RGBA Notation(eith transparency)*/
+      .rgba-color{
+         background-color:rgba(255,0,0,0.6);/*Red With Transparency */
+       }
+       /*5.HSL notation*/
+      .hsl-color{
+         background-color:hsl(300,76%,72%);/*Light Purple*/
+       }
+       /*6.HSLA notation*/
+      .hsla-color{
+         background-color:hsla(39,100%,50%,0.7);/*Orange With Transparency*/
+       }
+      </style>
+</head>
+<body>
+     <h2>24B11CS095</h2>
+     <h1>Different Ways to reference colors in CSS</h1>
+     <div class="color-box named-color">Named Color</div>
+     <div class="color-box hexa-color">Hex Color</div>
+     <div class="color-box rgb-color">RGB Color</div>
+     <div class="color-box rgba-color">RGBA Color</div>
+     <div class="color-box hsl-color">HSL Color</div>
+     <div class="color-box hsla-color">HSLA Color</div>
+</body>
+</html>
